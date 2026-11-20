@@ -1,0 +1,146 @@
+.hero-populaire {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 98%;
+    gap: 1%;
+    padding: 1%;
+}
+
+.left-side, .right-side {
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    align-items: start;
+    width: 50vw;
+    height: calc(100vh - 100px);
+    box-shadow: 1px 1px 2px rgba(0, 0, 0, 0.247);
+}
+
+.left-side  {
+    
+   
+    
+    background-image: url('../../../assets/produit-img/transparent/debardeurbleu.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+
+
+    animation-name: bas-haut;
+    animation-range: 0% 100%;
+    animation-timeline: view();
+}
+
+
+.right-side {
+   
+   
+    background-image: url('../../../assets/produit-img/transparent/casquettenoirehomme.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: top;
+
+}
+
+.bottom-side {
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    align-items: end;
+    /* background: red; */
+    width: 100%;
+    height: 80vh;
+    
+    background-image: url('../../../assets/produit-img/transparent/protmod.png');
+    background-repeat: no-repeat;
+    background-position: bottom;
+    background-size: cover;
+}
+
+.details-top-vente {
+    display: flex;
+    flex-direction: column;
+    font-family: "inter" , serif;
+    margin: 1%;
+    color: var(--blanc);
+}
+
+.bouton-top-vente {
+    color: var(--blanc);
+    background: var(--bleu-nuit);
+    width: 100px;
+    height: 35px;
+    margin-top: 2%;
+
+}
+
+.details-top-vente-bottom {
+    color: var(--bleu-profond);
+    align-items: end;
+}
+.details-top-vente-left {
+    color: var(--texte);
+}
+
+.details-mobile {
+    display: none;
+}
+
+
+
+@media (max-width : 1024px) {
+
+    .hero-populaire {
+        display: flex;
+        flex-direction: column;
+
+    }
+
+    .left-side , .right-side{
+        width: 100%;
+        margin-top: 1vh;
+        height: calc(100vh - 250px);
+        /* height: 100vh; */
+        /* background: maroon; */
+
+    }
+
+    .details-top-vente {
+        display: none;
+    }
+
+    .details-mobile {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        /* background: red; */
+        padding-inline: 5px;
+        padding-block: 25px ;
+        
+
+    }
+
+    .details-mobile p {
+        text-align: center;
+        font-family: "inter";
+        font-size: 14px;
+    }
+
+    .bouton-top-vente {
+        background: #00000000;
+        border: 2px solid var(--bleu-principal);
+        color: var(--bleu-principal);
+        width: 75vw;
+        max-width: 350px;
+    }
+
+}
+
+.container-home .hero-populaire { margin-inline: auto; }
+.container-home .left-side,
+.container-home .right-side,
+.container-home .bottom-side { align-items: center; }
+.container-home .details-top-vente,
+.container-home .details-mobile { align-items: center; text-align: center; }

@@ -1,0 +1,97 @@
+.right-side-container {
+    display: flex;
+    flex-direction: column;
+    font-family: "inter" ,serif;
+    position: fixed;
+    background: rgba(224, 166, 119, .18);
+    justify-content: space-between;
+    top: 88px;
+    right: 0;
+    bottom: 16px;
+    height: auto;
+    border-radius: 18px 0 0 18px;
+    overflow: hidden;
+    border: 1px solid var(--color-border);
+    box-shadow: 0 8px 24px var(--color-shadow);
+    width: 150px;
+   
+   
+
+}
+
+
+
+.block1 {
+    flex: 1;
+    min-height: 0;
+    overflow-y: scroll;
+    height: auto;
+    padding: 16px 16px 6vh;
+}
+
+
+.Bouton-right-side {
+    
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    
+    width: 100%;
+    border: 0px;
+    height: 50px;
+    gap: 10px;
+    border-radius: 0px;
+    font-weight: bold;
+    background: var(--bleu-nuit);
+    color: var(--blanc);
+
+}
+
+.Bouton-right-side:hover {
+    cursor: pointer;
+    background: var(--bleu-profond);
+    transition: 0.2s;
+}
+
+
+.montant-total {
+   
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    padding: 16px 16px 0;
+    font-size: 15px;
+    color: var(--bleu-profond);
+    font-weight: 700;
+}
+
+
+
+.montant-total .prix {
+    
+    font-size: 18px;
+    font-weight: bold;
+    color: var(--color-primary);
+}
+ 
+.trash-icon {
+    color: var(--texte);
+}
+
+.panierIcon {
+    width: 20px;
+    
+} 
+
+.produit-ensemble {
+    display: flex;
+    flex-direction: column;
+}
+
+@media (max-width:1150px) {
+
+    .right-side-container {
+        display: none;
+    }
+}

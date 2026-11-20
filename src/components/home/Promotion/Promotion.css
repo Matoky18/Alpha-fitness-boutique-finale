@@ -1,0 +1,307 @@
+/* Style général de la section Offre exclusive */
+.promotion-container {
+    width: 100%;
+    min-width: 0;
+    padding: 64px 24px;
+    background: var(--color-primary);
+    font-family: var(--font-body);
+}
+
+/* Disposition de la bannière : texte à gauche et image à droite */
+.promotion-banner {
+    position: relative;
+    display: grid;
+    grid-template-columns: .85fr 1.15fr;
+    /* max-width: 1100px; */
+
+    margin: 0 auto;
+    overflow: hidden;
+    border-radius: 32px;
+    background: transparent;
+    box-shadow: none;
+    /* background: yellow; */
+}
+
+/* Style des textes : zone de contenu, sous-titre et titre */
+.promotion-copy {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 48px;
+    color: var(--color-text);
+    background: var(--color-bg);
+}
+
+.promotion-eyebrow {
+    display: block;
+    margin-bottom: 18px;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+    color: var(--color-text-secondary);
+}
+
+.promotion-copy h2 {
+    margin: 0;
+    font-size: clamp(24px, 3vw, 36px);
+    font-weight: 600;
+    letter-spacing: -1px;
+    font-family: var(--font-display);
+}
+
+/* Style du −30 % : taille et dégradé bleu */
+.promotion-discount {
+    margin: 12px 0;
+    width: fit-content;
+    background: var(--color-primary);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    font-size: clamp(72px, 9vw, 112px);
+    line-height: 1.1;
+    font-weight: 800;
+    letter-spacing: 0;
+}
+
+.promotion-discount span {
+    color: inherit;
+    font-size: .65em;
+}
+
+/* Style de la phrase de présentation */
+.promotion-intro {
+    max-width: 330px;
+    color: var(--color-text-secondary);
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* Style des informations du produit : catégorie, nom et description */
+.promotion-product {
+    width: 100%;
+    margin-top: 26px;
+    padding-top: 22px;
+    border-top: 1px solid var(--color-border);
+    min-height: 127px;
+    animation: promotion-reveal .35s ease;
+}
+
+.promotion-category {
+    color: var(--color-primary);
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+.promotion-product h3 {
+    margin: 8px 0;
+    font-size: 21px;
+    font-weight: 600;
+    font-family: var(--font-display);
+}
+
+.promotion-product p {
+    color: var(--color-text-secondary);
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+/* Style du bouton Profiter de l'offre et de son effet au survol */
+.promotion-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 22px;
+    margin-top: 26px;
+    padding: 15px 23px;
+    border-radius: 30px;
+    background: var(--color-accent);
+    color: var(--color-primary);
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+    box-shadow: 0 8px 24px rgba(224, 166, 119, .28);
+    transition: background .2s, transform .2s;
+}
+
+.promotion-cta span {
+    font-size: 21px;
+    line-height: 1;
+}
+
+.promotion-cta:hover {
+    background: var(--color-accent-hover);
+    transform: translateY(-2px);
+}
+
+/* Style de l'image : cadre transparent, dimensions et étiquette */
+.promotion-visual {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 0;
+    margin: 0;
+    padding: 32px 0 0;
+    border: none;
+    border-radius: 24px;
+    background: transparent;
+    animation: promotion-reveal .35s ease;
+}
+
+.promotion-visual img {
+    display: block;
+    width: 100%;
+    height: 540px;
+    object-fit: contain;
+}
+
+.promotion-image-label {
+    position: absolute;
+    top: 22px;
+    left: 24px;
+    font-size: 9px;
+    letter-spacing: 2px;
+    font-weight: 700;
+    color: var(--color-text-secondary);
+}
+
+/* Disposition de la navigation sous la bannière */
+.promotion-navigation {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+    margin-top: 24px;
+}
+
+/* Style des boutons précédent et suivant */
+.promotion-arrow {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    border: 1px solid var(--color-border);
+    border-radius: 50%;
+    background: var(--color-surface);
+    color: var(--color-primary);
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.promotion-arrow:hover {
+    background: var(--color-primary);
+    color: var(--color-surface);
+}
+
+/* Style des petits indicateurs et de l'offre active */
+.promotion-indicators {
+    display: flex;
+    gap: 4px;
+}
+
+.promotion-dot {
+    display: grid;
+    place-items: center;
+    width: 28px;
+    height: 32px;
+    border: 0;
+    background: transparent;
+    cursor: pointer;
+}
+
+.promotion-dot::after {
+    content: '';
+    width: 7px;
+    height: 7px;
+    border-radius: 10px;
+    background: var(--color-text-secondary);
+    transition: width .2s;
+}
+
+.promotion-dot.is-active::after {
+    width: 22px;
+    background: var(--color-accent);
+}
+
+/* Contour des boutons et liens sélectionnés au clavier */
+.promotion-container :is(button, a):focus-visible {
+    outline: 3px solid var(--color-accent);
+    outline-offset: 4px;
+}
+
+/* Animation d'apparition lors du changement de photo */
+@keyframes promotion-reveal {
+    from {
+        opacity: .5;
+    }
+
+    to {
+        opacity: 1;
+    }
+
+}
+
+/* Affichage mobile : image au-dessus du texte */
+@media (max-width: 768px) {
+    .promotion-container {
+        padding: 40px 16px;
+    }
+
+    .promotion-banner {
+        grid-template-columns: minmax(0, 1fr);
+        border-radius: 26px;
+    }
+
+    .promotion-visual {
+        grid-row: 1;
+        margin: 0;
+        padding: 36px 0 0;
+        border-radius: 18px;
+    }
+
+    .promotion-visual img {
+        height: clamp(300px, 85vw, 440px);
+    }
+
+    /* Style des textes : zone de contenu, sous-titre et titre */
+    .promotion-copy {
+        padding: 28px 24px 32px;
+    }
+
+    .promotion-discount {
+        font-size: 80px;
+    }
+
+    .promotion-product {
+        min-height: 0;
+    }
+
+}
+
+/* Désactivation des animations selon les préférences de l'utilisateur */
+@media (prefers-reduced-motion: reduce) {
+    .promotion-visual,
+    .promotion-product {
+        animation: none;
+    }
+
+    .promotion-cta, .promotion-dot::after {
+        transition: none;
+    }
+
+}
+
+/* Centrage des textes et de la remise */
+.promotion-copy {
+    text-align: center;
+}
+
+.promotion-discount,
+.promotion-intro {
+    margin-inline: auto;
+}
+
+
+
