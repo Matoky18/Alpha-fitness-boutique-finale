@@ -63,7 +63,11 @@ Ce dépôt contient une démonstration frontend d'AlphaFitness. Le catalogue uti
 
 Les interfaces de connexion, de livraison et de paiement sont des simulations : elles ne réalisent ni authentification, ni transaction, ni enregistrement réel de commande. Ne pas saisir de véritables coordonnées bancaires dans la démonstration.
 
-L'intégration du backend est en cours de développement dans un dépôt distinct : [alphafitness-backend](https://github.com/Matoky18/alphafitness-backend).
+## Backend — En cours de développement
+
+Le backend d'AlphaFitness est actuellement en cours de développement avec Node.js, Express et PostgreSQL. Son intégration au frontend n'est pas encore réalisée.
+
+[Consulter le dépôt GitHub du backend — alphafitness-backend](https://github.com/Matoky18/alphafitness-backend).
 
 ## Licence
 
