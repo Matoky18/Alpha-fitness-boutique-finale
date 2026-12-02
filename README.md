@@ -59,7 +59,7 @@ npm run preview
 
 ## Statut et limites actuelles
 
-Ce dépôt contient une démonstration frontend d'AlphaFitness. Le catalogue utilise des données locales ; le panier et les favoris sont conservés dans l'état React et ne persistent pas après un rechargement.
+Ce dépôt contient une démonstration frontend d'AlphaFitness. Le projet utilise des données locales et l'intégration avec le backend reste à réaliser.
 
 Les interfaces de connexion, de livraison et de paiement sont des simulations : elles ne réalisent ni authentification, ni transaction, ni enregistrement réel de commande. Ne pas saisir de véritables coordonnées bancaires dans la démonstration.
 
