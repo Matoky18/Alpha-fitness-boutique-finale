@@ -101,8 +101,6 @@
     
 
     .Acheter-Maintenant {
-        position: absolute;
-        bottom: 75px;
         display: flex;
         flex-direction: column;
         align-items: center;
