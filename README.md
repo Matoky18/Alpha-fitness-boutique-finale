@@ -69,6 +69,3 @@ Le backend d'AlphaFitness est actuellement en cours de développement avec Node.
 
 [Consulter le dépôt GitHub du backend — alphafitness-backend](https://github.com/Matoky18/alphafitness-backend).
 
-## Licence
-
-Aucune licence open source n'est actuellement déclarée dans ce dépôt.
